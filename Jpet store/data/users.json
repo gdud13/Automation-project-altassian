@@ -1,0 +1,12 @@
+{
+  "valid_user_1": {
+    "username": "UserA",
+    "password": "Itaizafrir100"
+  },
+  "valid_user_2": {
+    "username": "UserB",
+    "password": "Itaizafrir1000"
+  },
+  "invalid_username": "wronguser123",
+  "invalid_password": "wrongpass123"
+}
